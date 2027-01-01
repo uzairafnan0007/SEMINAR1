@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "animejs": "^5.1.0"
+  },
+  "devDependencies": {
+    "@animatorkit/editor": "^1.2.0"
+  },
+  "scripts": {
+    "editor": "animejs-editor serve"
+  }
+}
